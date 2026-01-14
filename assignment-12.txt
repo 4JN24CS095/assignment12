@@ -1,0 +1,9 @@
+git config --global user.name Mohammed Zain
+git config --global user.email zainninja7@gmail.com
+git init
+git add 1.c
+git commit -m "Added 1.c"
+git revert 9825a79d0a261ca342194d65ba7a946316091cc2
+[main a79cfa4] Revert "Added 1.c!"
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ delete mode 100644 1.c
